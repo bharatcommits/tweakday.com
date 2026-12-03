@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tweakday.com/sitemap.xml
