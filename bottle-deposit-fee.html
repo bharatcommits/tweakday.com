@@ -57,6 +57,7 @@ summary{cursor:pointer;padding:18px 22px;font-weight:600}details p{padding:0 22p
 .final{background:var(--d);color:#fff;text-align:center}.final p{color:#CFE0D6;margin-bottom:28px}
 footer{padding:42px 0;font-size:14px;color:var(--m)}footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px}
 footer a{margin-right:18px}
+.steps{margin:0 0 34px 22px}.steps li{padding:7px 0 7px 6px}.steps code{background:var(--c);border-radius:5px;padding:1px 6px;font-size:14px}
 @media(max-width:960px){.cases{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){nav{display:none}.hero{padding:44px 0 56px}.hero .wrap,.plans,.grid,.cases{grid-template-columns:1fr}section{padding:60px 0}}
 </style>
@@ -79,6 +80,22 @@ footer a{margin-right:18px}
 <div class="demo"><h3>Example with a $0.10 deposit</h3><div class="row"><span>Sparkling water, 1 L × 6</span><span>$15.00</span></div><div class="row fee"><span>↳ Container deposit × 6</span><span>$0.60</span></div><div class="row total"><span>Total</span><span>$15.60</span></div></div>
 </div></div>
 <section id="setup"><div class="wrap"><h2>Set up a deposit in three steps</h2><p class="sub">One rule can cover the products you choose.</p><div class="grid"><article class="card"><span class="num">1</span><h3>Choose the products</h3><p>Create a fee and pick the drinks that carry a deposit: by specific product, variant, collection or product tag.</p></article><article class="card"><span class="num">2</span><h3>Set the deposit</h3><p>Enter a fixed amount, such as your deposit per bottle, and a name your customers will recognise.</p></article><article class="card"><span class="num">3</span><h3>Test, then activate</h3><p>Save the rule as Inactive and use Fee preview to check out. When the total is right, make it Active.</p></article></div></div></section>
+<section id="template"><div class="wrap faq"><h2>Use the Bottle Deposit template</h2><p class="sub">The app includes a ready-made rule that you can adjust.</p>
+<ol class="steps">
+<li>In Tweakday, open <b>Templates</b> and choose <b>Use This Template</b> on <b>Bottle Deposit</b>.</li>
+<li>In Shopify, tag each drink that carries a deposit with <code>bottle</code>, <code>can</code>, <code>glass-container</code> or <code>deposit-eligible</code>. Check that products without a deposit don't use these tags.</li>
+<li>Change the sample amount of 0.25 to your deposit.</li>
+<li>Open <b>More options</b> and check <b>Charge tax on this fee</b>. The template has it ticked, so untick it if your deposit isn't taxable.</li>
+<li>Save, then use <b>Fee preview</b> to see the deposit in your own store.</li>
+<li>When the total is right, subscribe and make the fee <b>Active</b>.</li>
+</ol>
+<h3>Deposit not showing?</h3>
+<ul class="steps">
+<li>No product matches. Add one of the tags, or target a product, variant or collection instead.</li>
+<li>The fee is still Inactive. Regular shoppers aren't charged until it is Active.</li>
+<li>You have unsaved changes. Fee preview uses the last saved version.</li>
+<li>You sell different deposit amounts. Create one fee per amount and target the specific products or variants.</li>
+</ul></div></section>
 <section class="alt"><div class="wrap faq"><h2>Before you go live</h2><p class="sub">Deposit rules differ from place to place. Check the correct amount, labelling, tax treatment and refund process where you sell. Tweakday charges the amount you set.</p></div></section>
 <section id="faq"><div class="wrap faq"><h2>Bottle deposit questions</h2><p class="sub">Short answers for store owners.</p><details open><summary>Does the deposit follow the quantity?</summary><p>Yes. The fee is charged per item, so six bottles carry six deposits.</p></details><details><summary>How do I handle multipacks?</summary><p>A pack sold as one item carries one fee. Give each pack size its own deposit amount, for example by targeting the pack variant.</p></details><details><summary>Can customers remove the deposit?</summary><p>No. The fee is attached to the product at checkout, so customers cannot remove it on its own.</p></details><details><summary>Do I need to create a deposit product?</summary><p>No. Tweakday creates the fee item for you.</p></details><details><summary>Do I need Shopify Plus?</summary><p>No. Per-item fees work without Shopify Plus, theme edits or custom code.</p></details><details><summary>Can I charge tax on the deposit?</summary><p>The fee has a setting for whether to charge tax on it. Whether a deposit is taxable depends on where you sell, so confirm that first.</p></details><details><summary>Which plan do I need?</summary><p>You can create and preview the rule for free. Charging customers needs the Pro plan: $14.99 per month or $149 per year, with a 7-day free trial.</p></details></div></section>
 <section class="final"><div class="wrap"><h2>Stop adding deposits by hand</h2><p>Create the rule and test it in your own checkout.</p><a class="btn light" href="https://apps.shopify.com/tweakday-checkout-rules" target="_blank" rel="noopener" data-place="deposit_footer">Start 7-day free trial</a></div></section>
