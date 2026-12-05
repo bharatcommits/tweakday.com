@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shopify Eco Fee at Checkout | Tweakday</title>
+<meta name="description" content="Add an eco or recycling fee to electronics, batteries, appliances or tyres at Shopify checkout. Charged per item, no code, no Shopify Plus.">
+<link rel="canonical" href="https://tweakday.com/eco-fee.html">
+<meta property="og:title" content="Shopify Eco Fee at Checkout | Tweakday">
+<meta property="og:description" content="Add an eco or recycling fee to electronics, batteries, appliances or tyres at Shopify checkout. Charged per item, no code, no Shopify Plus.">
+<meta property="og:url" content="https://tweakday.com/eco-fee.html">
+<meta property="og:image" content="https://tweakday.com/images/assets/og.png">
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+<style>
+@font-face{font-family:gordita;src:url(fonts/gordita/gordita_regular-webfont.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:gordita;src:url(fonts/gordita/gordita_medium-webfont.woff2) format('woff2');font-weight:500 700;font-display:swap}
+:root{--d:#1D4332;--g:#5BE35B;--c:#F6F3E9;--t:#14211B;--m:#56655D;--l:#E4E7E2}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:gordita,system-ui,sans-serif;color:var(--t);line-height:1.65;background:#fff}
+.wrap{max-width:1120px;margin:auto;padding:0 22px}a{color:inherit}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);border-bottom:1px solid var(--l)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;text-decoration:none}
+nav{display:flex;gap:28px;font-size:15px}nav a{text-decoration:none;color:var(--m)}nav a:hover{color:var(--d)}
+.btn{display:inline-block;background:var(--d);color:#fff;text-decoration:none;font-weight:600;padding:15px 26px;border-radius:10px;border:2px solid var(--d)}
+.btn:hover{background:#12301F}.btn.small{padding:9px 16px;font-size:14px}.btn.light{background:var(--g);border-color:var(--g);color:var(--d)}
+.btn.ghost{background:transparent;color:var(--d)}.btn.ghost:hover{background:var(--c)}
+.hero{background:var(--c);padding:76px 0 84px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.pill{display:inline-block;background:#fff;border:1px solid var(--l);border-radius:99px;padding:6px 14px;font-size:13px;color:var(--d);margin-bottom:22px}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.12;letter-spacing:-.02em;margin-bottom:20px}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.2;letter-spacing:-.015em;text-align:center;margin-bottom:12px}
+h3{font-size:18px;margin-bottom:8px}.lead{font-size:18px;color:var(--m);max-width:540px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 14px}.note{font-size:13px;color:var(--m)}
+.demo{background:#fff;border-radius:18px;padding:26px;box-shadow:0 24px 60px rgba(29,67,50,.14)}
+.demo h3{font-size:14px;color:var(--m);font-weight:500}
+.row{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--l)}
+.row.fee{padding-left:18px;font-size:14px;color:var(--d)}.row.total{border:0;font-weight:700;font-size:20px;padding-bottom:0}
+.qty{display:flex;align-items:center;gap:12px;margin-top:6px}.qty button{width:32px;height:32px;border-radius:8px;border:1px solid var(--l);background:#fff;font-size:18px;cursor:pointer}
+.tag{background:var(--g);color:var(--d);border-radius:5px;font-size:11px;font-weight:600;padding:2px 7px;margin-left:8px}
+section{padding:84px 0}section.alt{background:var(--c)}.sub{text-align:center;color:var(--m);margin:0 auto 42px;max-width:620px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--l);border-radius:14px;padding:26px}.card p,figcaption{color:var(--m);font-size:15px}
+.cases{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.cases .card{padding:20px;border-top:4px solid var(--g)}
+.num{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--d);color:var(--g);font-weight:700;margin-bottom:16px}
+.stars{color:#E8A400;letter-spacing:2px;margin-bottom:12px}blockquote{margin-bottom:16px;font-size:15px}
+.toggle{display:flex;justify-content:center;gap:6px;margin-bottom:30px}
+.toggle button{font:inherit;font-size:14px;padding:9px 20px;border-radius:99px;border:1px solid var(--d);background:#fff;color:var(--d);cursor:pointer}
+.toggle button[aria-pressed=true]{background:var(--d);color:#fff}
+.plans{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;max-width:780px;margin:auto}#pricing .plans{grid-template-columns:repeat(3,1fr);max-width:1076px}@media(max-width:900px){#pricing .plans{grid-template-columns:1fr;max-width:440px}}
+.plan{display:flex;flex-direction:column}.plan.pro{border:2px solid var(--d)}
+.price{font-size:42px;font-weight:700;margin:6px 0 2px}.price small{font-size:15px;color:var(--m);font-weight:400}
+.plan ul{list-style:none;margin:20px 0 26px;flex:1}.plan li{padding:7px 0 7px 26px;position:relative;font-size:15px}
+.plan li:before{content:"✓";position:absolute;left:0;color:var(--d);font-weight:700}.plan .btn{text-align:center}
+.faq{max-width:760px}details{border:1px solid var(--l);border-radius:12px;margin-bottom:12px;background:#fff}
+summary{cursor:pointer;padding:18px 22px;font-weight:600}details p{padding:0 22px 20px;color:var(--m)}
+.final{background:var(--d);color:#fff;text-align:center}.final p{color:#CFE0D6;margin-bottom:28px}
+footer{padding:42px 0;font-size:14px;color:var(--m)}footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px}
+footer a{margin-right:18px}
+.steps{margin:0 0 34px 22px}.steps li{padding:7px 0 7px 6px}.steps code{background:var(--c);border-radius:5px;padding:1px 6px;font-size:14px}
+@media(max-width:960px){.cases{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){nav{display:none}.hero{padding:44px 0 56px}.hero .wrap,.plans,.grid,.cases{grid-template-columns:1fr}section{padding:60px 0}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does the eco fee follow the quantity?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The fee is charged per item, so four tyres carry four fees."}}, {"@type": "Question", "name": "Can I charge different amounts for different products?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Create one fee per amount and target each group of products."}}, {"@type": "Question", "name": "Does Tweakday work out the legal amount for me?", "acceptedAnswer": {"@type": "Answer", "text": "No. You enter the amount. Confirm what applies where you sell."}}, {"@type": "Question", "name": "Can I limit the fee to certain markets?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A per-item fee rule can apply to all markets or only the ones you select."}}, {"@type": "Question", "name": "Can customers remove the fee?", "acceptedAnswer": {"@type": "Answer", "text": "No. The fee is attached to the product at checkout, so customers cannot remove it on its own."}}, {"@type": "Question", "name": "Do I need Shopify Plus?", "acceptedAnswer": {"@type": "Answer", "text": "No. Per-item fees work without Shopify Plus, theme edits or custom code."}}, {"@type": "Question", "name": "Which plan do I need?", "acceptedAnswer": {"@type": "Answer", "text": "You can create and preview the rule for free. Charging customers needs the Pro plan: $14.99 per month or $149 per year, with a 7-day free trial."}}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ENQXY7T8CD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-ENQXY7T8CD');</script>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="/"><img src="images/logo/logo.svg?v=2" alt="" width="40" height="40">TweakDay</a>
+<nav><a href="#setup">Setup</a><a href="#faq">FAQ</a><a href="/#pricing">Pricing</a></nav>
+<a class="btn small" href="https://apps.shopify.com/tweakday-checkout-rules" target="_blank" rel="noopener" data-place="eco_header">Install app</a>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+<div><h1>Add an eco fee at Shopify checkout</h1>
+<p class="lead">Attach a recycling or environmental fee to the products that carry it, such as electronics, batteries, appliances or tyres. No code and no Shopify Plus.</p>
+<div class="actions"><a class="btn" href="https://apps.shopify.com/tweakday-checkout-rules" target="_blank" rel="noopener" data-place="eco_hero">Start 7-day free trial</a><a class="btn ghost" href="#setup">See the setup</a></div>
+<p class="note">Test free. Charging customers needs Pro, $14.99/month.</p></div>
+<div class="demo"><h3>Example with a $3.00 eco fee</h3><div class="row"><span>Car tyre × 4</span><span>$360.00</span></div><div class="row fee"><span>↳ Environmental fee × 4</span><span>$12.00</span></div><div class="row total"><span>Total</span><span>$372.00</span></div></div>
+</div></div>
+<section id="setup"><div class="wrap"><h2>Set up an eco fee in three steps</h2><p class="sub">The fee follows the quantity, so four tyres carry four fees.</p><div class="grid"><article class="card"><span class="num">1</span><h3>Choose the products</h3><p>Create a fee and pick the items that carry an eco fee: by specific product, variant, collection or product tag.</p></article><article class="card"><span class="num">2</span><h3>Set the amount</h3><p>Enter a fixed amount or a percentage of the product price, and a name your customers will recognise.</p></article><article class="card"><span class="num">3</span><h3>Test, then activate</h3><p>Save the rule as Inactive and use Fee preview to check out. When the total is right, make it Active.</p></article></div></div></section>
+<section id="template"><div class="wrap faq"><h2>Use the Eco Fee template</h2><p class="sub">The app includes a ready-made rule that you can adjust.</p>
+<ol class="steps"><li>In Tweakday, open <b>Templates</b> and choose <b>Use This Template</b> on <b>Eco Fee</b>.</li><li>In Shopify, tag each product that carries the fee with <code>electronics</code>, <code>battery</code>, <code>appliance</code>, <code>tyre</code> or <code>eco-fee</code>. Check that products without this fee don't use these tags.</li><li>Change the sample amount of 3 to your fee.</li><li>Open <b>More options</b> and check <b>Charge tax on this fee</b>. The template has it ticked, so untick it if your fee isn't taxable.</li><li>Save, then use <b>Fee preview</b> to see the fee in your own store.</li><li>When the total is right, subscribe and make the fee <b>Active</b>.</li></ol>
+<h3>Fee not showing, or showing twice?</h3>
+<ul class="steps"><li>No product matches. Add one of the tags, or target a product, variant or collection instead.</li><li>The fee is still Inactive. Regular shoppers aren't charged until it is Active.</li><li>You have unsaved changes. Fee preview uses the last saved version.</li><li>Different product types have different amounts. Create one fee per amount and give each its own tag.</li><li>The Installation Fee template also uses the <code>appliance</code> tag. If both fees are active, a product with that tag gets both.</li></ul></div></section>
+<section class="alt"><div class="wrap faq"><h2>Before you go live</h2><p class="sub">Eco and recycling fee rules differ by place and product type. Check which products need a fee, the correct amount, how it must be shown and whether it is taxable where you sell. Tweakday charges the amount you set.</p></div></section>
+<section id="faq"><div class="wrap faq"><h2>Eco fee questions</h2><p class="sub">Short answers for store owners.</p><details open><summary>Does the eco fee follow the quantity?</summary><p>Yes. The fee is charged per item, so four tyres carry four fees.</p></details><details><summary>Can I charge different amounts for different products?</summary><p>Yes. Create one fee per amount and target each group of products.</p></details><details><summary>Does Tweakday work out the legal amount for me?</summary><p>No. You enter the amount. Confirm what applies where you sell.</p></details><details><summary>Can I limit the fee to certain markets?</summary><p>Yes. A per-item fee rule can apply to all markets or only the ones you select.</p></details><details><summary>Can customers remove the fee?</summary><p>No. The fee is attached to the product at checkout, so customers cannot remove it on its own.</p></details><details><summary>Do I need Shopify Plus?</summary><p>No. Per-item fees work without Shopify Plus, theme edits or custom code.</p></details><details><summary>Which plan do I need?</summary><p>You can create and preview the rule for free. Charging customers needs the Pro plan: $14.99 per month or $149 per year, with a 7-day free trial.</p></details></div></section>
+<section class="final"><div class="wrap"><h2>Stop adding eco fees by hand</h2><p>Create the rule and test it in your own checkout.</p><a class="btn light" href="https://apps.shopify.com/tweakday-checkout-rules" target="_blank" rel="noopener" data-place="eco_footer">Start 7-day free trial</a></div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Tweakday. All rights reserved.</span><span><a href="/">Home</a><a href="bottle-deposit-fee.html">Bottle deposits</a><a href="handling-fee.html">Handling fees</a><a href="installation-fee.html">Installation fees</a><a href="policy.html">Privacy policy</a></span></div></footer>
+<script>document.querySelectorAll('[data-place]').forEach(function(a){a.addEventListener('click',function(){gtag('event','install_click',{place:a.dataset.place})})});</script>
+</body>
+</html>
