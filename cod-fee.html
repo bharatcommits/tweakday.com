@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shopify Cash on Delivery (COD) Fee | Tweakday</title>
+<meta name="description" content="Add a cash on delivery fee in Shopify checkout. The fee appears when the customer picks COD and goes away if they switch. For Shopify Plus.">
+<link rel="canonical" href="https://tweakday.com/cod-fee.html">
+<meta property="og:title" content="Shopify Cash on Delivery (COD) Fee | Tweakday">
+<meta property="og:description" content="Add a cash on delivery fee in Shopify checkout. The fee appears when the customer picks COD and goes away if they switch. For Shopify Plus.">
+<meta property="og:url" content="https://tweakday.com/cod-fee.html">
+<meta property="og:image" content="https://tweakday.com/images/assets/og.png">
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+<style>
+@font-face{font-family:gordita;src:url(fonts/gordita/gordita_regular-webfont.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:gordita;src:url(fonts/gordita/gordita_medium-webfont.woff2) format('woff2');font-weight:500 700;font-display:swap}
+:root{--d:#1D4332;--g:#5BE35B;--c:#F6F3E9;--t:#14211B;--m:#56655D;--l:#E4E7E2}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:gordita,system-ui,sans-serif;color:var(--t);line-height:1.65;background:#fff}
+.wrap{max-width:1120px;margin:auto;padding:0 22px}a{color:inherit}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);border-bottom:1px solid var(--l)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;text-decoration:none}.brand img{display:block}@media(max-width:760px){.brand img{width:174px;height:29px}}@media(max-width:360px){.brand img{width:144px;height:24px}header .btn{white-space:nowrap}}
+nav{display:flex;gap:28px;font-size:15px}nav a{text-decoration:none;color:var(--m)}nav a:hover{color:var(--d)}
+.btn{display:inline-block;background:var(--d);color:#fff;text-decoration:none;font-weight:600;padding:15px 26px;border-radius:10px;border:2px solid var(--d)}
+.btn:hover{background:#12301F}.btn.small{padding:9px 16px;font-size:14px}.btn.light{background:var(--g);border-color:var(--g);color:var(--d)}
+.btn.ghost{background:transparent;color:var(--d)}.btn.ghost:hover{background:var(--c)}
+.hero{background:var(--c);padding:76px 0 84px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.pill{display:inline-block;background:#fff;border:1px solid var(--l);border-radius:99px;padding:6px 14px;font-size:13px;color:var(--d);margin-bottom:22px}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.12;letter-spacing:-.02em;margin-bottom:20px}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.2;letter-spacing:-.015em;text-align:center;margin-bottom:12px}
+h3{font-size:18px;margin-bottom:8px}.lead{font-size:18px;color:var(--m);max-width:540px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 14px}.note{font-size:13px;color:var(--m)}
+.demo{background:#fff;border-radius:18px;padding:26px;box-shadow:0 24px 60px rgba(29,67,50,.14)}
+.demo h3{font-size:14px;color:var(--m);font-weight:500}
+.row{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--l)}
+.row.fee{padding-left:18px;font-size:14px;color:var(--d)}.row.total{border:0;font-weight:700;font-size:20px;padding-bottom:0}
+.qty{display:flex;align-items:center;gap:12px;margin-top:6px}.qty button{width:32px;height:32px;border-radius:8px;border:1px solid var(--l);background:#fff;font-size:18px;cursor:pointer}
+.tag{background:var(--g);color:var(--d);border-radius:5px;font-size:11px;font-weight:600;padding:2px 7px;margin-left:8px}
+section{padding:84px 0}section.alt{background:var(--c)}.sub{text-align:center;color:var(--m);margin:0 auto 42px;max-width:620px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--l);border-radius:14px;padding:26px}.card p,figcaption{color:var(--m);font-size:15px}
+.cases{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.cases .card{padding:20px;border-top:4px solid var(--g)}
+.num{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--d);color:var(--g);font-weight:700;margin-bottom:16px}
+.stars{color:#E8A400;letter-spacing:2px;margin-bottom:12px}blockquote{margin-bottom:16px;font-size:15px}
+.toggle{display:flex;justify-content:center;gap:6px;margin-bottom:30px}
+.toggle button{font:inherit;font-size:14px;padding:9px 20px;border-radius:99px;border:1px solid var(--d);background:#fff;color:var(--d);cursor:pointer}
+.toggle button[aria-pressed=true]{background:var(--d);color:#fff}
+.plans{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;max-width:780px;margin:auto}#pricing .plans{grid-template-columns:repeat(3,1fr);max-width:1076px}@media(max-width:900px){#pricing .plans{grid-template-columns:1fr;max-width:440px}}
+.plan{display:flex;flex-direction:column}.plan.pro{border:2px solid var(--d)}
+.price{font-size:42px;font-weight:700;margin:6px 0 2px}.price small{font-size:15px;color:var(--m);font-weight:400}
+.plan ul{list-style:none;margin:20px 0 26px;flex:1}.plan li{padding:7px 0 7px 26px;position:relative;font-size:15px}
+.plan li:before{content:"✓";position:absolute;left:0;color:var(--d);font-weight:700}.plan .btn{text-align:center}
+.faq{max-width:760px}details{border:1px solid var(--l);border-radius:12px;margin-bottom:12px;background:#fff}
+summary{cursor:pointer;padding:18px 22px;font-weight:600}details p{padding:0 22px 20px;color:var(--m)}
+.final{background:var(--d);color:#fff;text-align:center}.final p{color:#CFE0D6;margin-bottom:28px}
+footer{padding:42px 0;font-size:14px;color:var(--m)}footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px}
+footer a{margin-right:18px}
+.steps{margin:0 0 34px 22px}.steps li{padding:7px 0 7px 6px}.steps code{background:var(--c);border-radius:5px;padding:1px 6px;font-size:14px}
+@media(max-width:960px){.cases{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){nav{display:none}.hero{padding:44px 0 56px}.hero .wrap,.plans,.grid,.cases{grid-template-columns:1fr}section{padding:60px 0}}
+.news{padding:18px 0;background:var(--d);color:#fff}.news .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 22px;font-size:15px}.news ul{justify-content:center}.news strong{color:var(--g)}.news ul{display:flex;flex-wrap:wrap;gap:6px 18px;list-style:none;margin:0;padding:0}.news li:before{content:"✓ ";color:var(--g)}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When is the COD fee added?", "acceptedAnswer": {"@type": "Answer", "text": "When the customer selects cash on delivery in checkout. If they switch to another payment method, the fee is removed."}}, {"@type": "Question", "name": "Fixed or percentage?", "acceptedAnswer": {"@type": "Answer", "text": "Either. Use a fixed amount, or a percentage of the order subtotal (fees themselves aren't counted)."}}, {"@type": "Question", "name": "How does the fee show in checkout?", "acceptedAnswer": {"@type": "Answer", "text": "Order fees show inside one Additional fees line, with each fee and its price listed under it."}}, {"@type": "Question", "name": "Can I turn off tax on the fee?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Under More options, untick Charge tax on this fee. You can also add an optional details line and an image there."}}, {"@type": "Question", "name": "Do I need Shopify Plus?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Fees that depend on the payment method or the shipping address are added in checkout, which needs Shopify Plus. Per-item fees work on every Shopify plan."}}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ENQXY7T8CD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-ENQXY7T8CD');</script>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="/"><img src="images/logo/logo-full.svg" alt="TweakDay" width="204" height="34"></a>
+<nav><a href="#setup">Setup</a><a href="#faq">FAQ</a><a href="/#pricing">Pricing</a></nav>
+<a class="btn small" href="https://apps.shopify.com/tweakday-checkout-rules" target="_blank" rel="noopener" data-place="cod_header">Install app</a>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+<div><h1>Add a cash on delivery (COD) fee in Shopify</h1>
+<p class="lead">Charge a fee only when the customer chooses cash on delivery. If they switch to another payment method, the fee comes off by itself. No code.</p>
+<div class="actions"><a class="btn" href="https://apps.shopify.com/tweakday-checkout-rules" target="_blank" rel="noopener" data-place="cod_hero">Start 7-day free trial</a><a class="btn ghost" href="#setup">See the setup</a></div>
+<p class="note">For Shopify Plus stores. Create and test the fee for free; charging customers needs the Shopify Plus Store plan, $19.99/month.</p></div>
+<div class="demo"><h3>Example: $2.00 COD fee</h3><div class="row"><span>Cotton kurta × 1</span><span>$30.00</span></div><div class="row"><span>Payment</span><span>Cash on delivery</span></div><div class="row fee"><span>↳ Cash on Delivery Fee</span><span>$2.00</span></div><div class="row total"><span>Total</span><span>$32.00</span></div></div>
+</div></div>
+<section id="setup"><div class="wrap"><h2>Set it up in three steps</h2><p class="sub">One fee per order, added in checkout.</p><div class="grid"><article class="card"><span class="num">1</span><h3>Pick cash on delivery</h3><p>Set the fee to apply when the payment method is cash on delivery.</p></article><article class="card"><span class="num">2</span><h3>Set the fee</h3><p>A fixed amount, or a percentage of the order subtotal, with a name customers understand.</p></article><article class="card"><span class="num">3</span><h3>Test, then activate</h3><p>Save the fee as Inactive and use Fee preview to try it in your checkout. When it looks right, make it Active.</p></article></div></div></section>
+<section id="template"><div class="wrap faq"><h2>Use the Cash on Delivery fee template</h2><p class="sub">The app includes a ready-made fee that you can adjust.</p>
+<ol class="steps"><li>In Tweakday, open <b>Templates</b>, go to the order fees and choose <b>Cash on Delivery fee</b>.</li><li>Set your fee amount and the fee title customers see.</li><li>Follow the <b>Setup</b> card on the right of the editor to add the Tweakday block in your checkout editor.</li><li>Save, then use <b>Fee preview</b> to try it in your own checkout.</li><li>When the total is right, make the fee <b>Active</b>.</li></ol>
+<h3>Fee not showing?</h3>
+<ul class="steps"><li>Your store has no cash on delivery payment method turned on in Shopify.</li><li>The Tweakday block isn't in your checkout yet. The Setup card in the editor opens the checkout editor for you.</li><li>The fee is still Inactive. Regular shoppers aren't charged until it is Active.</li><li>You have unsaved changes. Fee preview uses the last saved version.</li></ul></div></section>
+<section class="alt"><div class="wrap faq"><h2>Before you go live</h2><p class="sub">Tell customers about the COD fee before they pay, for example on your shipping or payment page, and check the rules for payment fees where you sell. Tweakday charges the amount you set.</p></div></section>
+<section id="faq"><div class="wrap faq"><h2>Questions</h2><p class="sub">Short answers for store owners.</p><details open><summary>When is the COD fee added?</summary><p>When the customer selects cash on delivery in checkout. If they switch to another payment method, the fee is removed.</p></details><details><summary>Fixed or percentage?</summary><p>Either. Use a fixed amount, or a percentage of the order subtotal (fees themselves aren't counted).</p></details><details><summary>How does the fee show in checkout?</summary><p>Order fees show inside one <b>Additional fees</b> line, with each fee and its price listed under it.</p></details><details><summary>Can I turn off tax on the fee?</summary><p>Yes. Under <b>More options</b>, untick <b>Charge tax on this fee</b>. You can also add an optional details line and an image there.</p></details><details><summary>Do I need Shopify Plus?</summary><p>Yes. Fees that depend on the payment method or the shipping address are added in checkout, which needs Shopify Plus. Per-item fees work on every Shopify plan.</p></details></div></section>
+<section class="final"><div class="wrap"><h2>Make cash on delivery pay for itself</h2><p>Create the fee and test it in your own checkout.</p><a class="btn light" href="https://apps.shopify.com/tweakday-checkout-rules" target="_blank" rel="noopener" data-place="cod_footer">Start 7-day free trial</a></div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Tweakday. All rights reserved.</span><span><a href="/">Home</a><a href="use-cases.html">Use cases</a><a href="eco-fee.html">Eco fees</a><a href="handling-fee.html">Handling fees</a><a href="installation-fee.html">Installation fees</a><a href="tariff-surcharge.html">Tariffs</a><a href="cod-fee.html">COD fees</a><a href="card-surcharge.html">Card surcharges</a><a href="remote-area-fee.html">Remote area fees</a><a href="policy.html">Privacy policy</a></span></div></footer>
+<script>document.querySelectorAll('[data-place]').forEach(function(a){a.addEventListener('click',function(){gtag('event','install_click',{place:a.dataset.place})})});</script>
+<script src="js/menu.js?v=1"></script>
+</body>
+</html>
